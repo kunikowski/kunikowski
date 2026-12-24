@@ -8,7 +8,7 @@ I build small, practical tools for Linux and Android, and test them by using the
 Shows how the planets pull the Sun around the Solar System's centre of mass, with a
 true-scale map from the moons of Mars to the nearest galaxies. It runs on Linux and
 Android, and its accuracy is checked against NASA JPL data.
-*Python, JavaScript, Java*
+**[Try it in your browser](https://kunikowski.github.io/solarbary/)** · *Python, JavaScript, Java*
 
 ## How I work
 
